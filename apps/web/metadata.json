@@ -1,0 +1,7 @@
+{
+  "name": "EventMaster - Activity Registration System",
+  "description": "A comprehensive event management and registration system featuring user roles, QR code ticketing, and real-time check-in scanning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
